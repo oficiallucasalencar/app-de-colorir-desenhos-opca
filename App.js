@@ -59,6 +59,23 @@ const DESENHOS = [
       { id: 'janela_foguete', d: 'M 130 100 A 20 20 0 1 0 130 140 A 20 20 0 1 0 130 100 Z', defaultColor: '#FFFFFF', name: 'Escotilha' },
       { id: 'fogo', d: 'M 130 220 L 150 270 L 170 220 Z', defaultColor: '#FFFFFF', name: 'Chama' }
     ]
+  },
+  {
+    titulo: 'Paisagem Completa',
+    paths: [
+      { id: 'gramado', d: 'M 0 230 L 300 230 L 300 300 L 0 300 Z', defaultColor: '#FFFFFF', name: 'Gramado' },
+      { id: 'sol', d: 'M 245 55 A 22 22 0 1 0 245 55.1 Z', defaultColor: '#FFFFFF', name: 'Sol' },
+      { id: 'casa_parede', d: 'M 40 155 L 145 155 L 145 230 L 40 230 Z', defaultColor: '#FFFFFF', name: 'Fachada da Casa' },
+      { id: 'casa_telhado', d: 'M 30 155 L 92 105 L 155 155 Z', defaultColor: '#FFFFFF', name: 'Telhado' },
+      { id: 'casa_porta', d: 'M 80 185 L 105 185 L 105 230 L 80 230 Z', defaultColor: '#FFFFFF', name: 'Porta' },
+      { id: 'casa_janela', d: 'M 52 172 L 70 172 L 70 192 L 52 192 Z', defaultColor: '#FFFFFF', name: 'Janela' },
+      { id: 'carro_corpo', d: 'M 165 212 L 265 212 L 265 236 L 165 236 Z', defaultColor: '#FFFFFF', name: 'Carroceria' },
+      { id: 'carro_teto', d: 'M 185 192 L 240 192 L 252 212 L 175 212 Z', defaultColor: '#FFFFFF', name: 'Teto do Carro' },
+      { id: 'roda_esq', d: 'M 188 236 A 12 12 0 1 0 188 236.1 Z', defaultColor: '#FFFFFF', name: 'Roda Esquerda' },
+      { id: 'roda_dir', d: 'M 244 236 A 12 12 0 1 0 244 236.1 Z', defaultColor: '#FFFFFF', name: 'Roda Direita' },
+      { id: 'arvore_tronco', d: 'M 268 185 L 282 185 L 282 230 L 268 230 Z', defaultColor: '#FFFFFF', name: 'Tronco' },
+      { id: 'arvore_copa', d: 'M 275 142 A 26 26 0 1 0 275 142.1 Z', defaultColor: '#FFFFFF', name: 'Copa da Arvore' }
+    ]
   }
 ];
 
